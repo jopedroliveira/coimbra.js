@@ -45,6 +45,8 @@
 
 	.logo {
 		width: fit-content;
+		height: fit-content;
 		will-change: translate;
+		max-width: 70vw;
 	}
 </style>
