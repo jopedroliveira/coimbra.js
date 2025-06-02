@@ -4,7 +4,7 @@
 
 	let el: HTMLDivElement = $state(undefined as unknown as HTMLDivElement);
 	let transform = $state({ x: 1, y: 1 });
-	let motion = $state({ x: 5, y: 5 });
+	let motion = $state({ x: 2, y: 2 });
 
 	function handleCollisions() {
 		const rect = el.getBoundingClientRect();
@@ -30,21 +30,21 @@
 </script>
 
 <main class="wrapper">
-	<div class="logo" bind:this={el} style:translate="{transform.x}px {transform.y}px"></div>
+	<div class="logo" bind:this={el} style:translate="{transform.x}px {transform.y}px">
+		<img src="/logo.png" alt="Coimbra.js" />
+	</div>
 </main>
 
 <style>
 	.wrapper {
-		background-color: #242424;
+		background-color: #181818;
 		width: 100%;
 		height: 100vh;
 		overflow: hidden;
 	}
 
 	.logo {
-		width: 200px;
-		height: 150px;
-		background: #eee;
+		width: fit-content;
 		will-change: translate;
 	}
 </style>
