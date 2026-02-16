@@ -29,6 +29,20 @@
 	});
 </script>
 
+<svelte:head>
+	<title>Coimbra.js — JavaScript Community in Coimbra</title>
+	<meta name="description" content="Coimbra.js is a JavaScript community based in Coimbra, Portugal. Join us for meetups, talks, and everything JS." />
+	<meta property="og:title" content="Coimbra.js — JavaScript Community in Coimbra" />
+	<meta property="og:description" content="Coimbra.js is a JavaScript community based in Coimbra, Portugal. Join us for meetups, talks, and everything JS." />
+	<meta property="og:image" content="https://coimbrajs.dev/logo.png" />
+	<meta property="og:url" content="https://coimbrajs.dev" />
+	<meta property="og:type" content="website" />
+	<meta name="twitter:card" content="summary_large_image" />
+	<meta name="twitter:title" content="Coimbra.js — JavaScript Community in Coimbra" />
+	<meta name="twitter:description" content="Coimbra.js is a JavaScript community based in Coimbra, Portugal. Join us for meetups, talks, and everything JS." />
+	<meta name="twitter:image" content="https://coimbrajs.dev/logo.png" />
+</svelte:head>
+
 <main class="wrapper">
 	<div class="logo" bind:this={el} style:translate="{transform.x}px {transform.y}px">
 		<img src="/logo.png" alt="Coimbra.js" />
